@@ -4,11 +4,11 @@
 
 > **Public documentation note · November 3, 2026:** The default branch remains a recovery/documentation landing page. Older automated analysis workflows are not the current manual, on-demand direction. Reconcile source and privacy controls before describing a full application or release.
 
-[Recovery work](https://github.com/devonalanakins/ideaflow/pull/1) · [Development branches](https://github.com/devonalanakins/ideaflow/pulls)
+[Analyzer recovery and synthetic tests](https://github.com/devonalanakins/ideaflow/pull/1) · [Pull requests](https://github.com/devonalanakins/ideaflow/pulls)
 
-IdeaFlow is an idea-capture and occasional meeting-workflow project. It is being separated into its own public-safe source repository, independent of the private recordings and transcripts it may process.
+IdeaFlow is a project for idea capture, on-demand analysis, and occasional meeting workflows. It is being separated into its own public-safe source repository, independent of the private recordings and transcripts it may process.
 
-## Source status
+## Source status and recovery
 
 **Reconciliation pending.** An earlier intake/analyzer/operations code archive and a separate meeting-presenter release have been identified. The older intake implementation predates the latest workflow decision and must not be presumed to match production. No verified standalone source has been imported here yet.
 
